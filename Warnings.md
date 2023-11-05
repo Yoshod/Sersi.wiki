@@ -18,6 +18,7 @@ https://github.com/Yoshod/Sersi/assets/10157815/cc6547cb-8be6-474c-9d70-461351e0
 
 This marks a Sersi Warning Case as no longer active, however it will still show up in case searches.
 
+
 ## Deleting a Warning
 https://github.com/Yoshod/Sersi/assets/10157815/b55ba4f2-f33d-4f09-8bed-2210d6aaa6a5
 
@@ -26,3 +27,14 @@ https://github.com/Yoshod/Sersi/assets/10157815/b55ba4f2-f33d-4f09-8bed-2210d6aa
 **Required Role:** Administrator.
 
 This deletes a warning case from Sersi entirely, removing all history of its existence.
+
+
+## Editing a Warning
+https://github.com/Yoshod/Sersi/assets/10157815/340a9e1d-54c2-4981-9c22-58b3f2ec73cc
+
+`/cases edit (case type) (case id) (whichever value you want to edit)`
+
+**Required Role:** Trial Moderator or higher.
+
+This allows you to edit either the offence, detail, or both for a warning case.
+
