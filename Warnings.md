@@ -4,7 +4,8 @@ https://github.com/Yoshod/Sersi/assets/10157815/a1c0d992-4653-46b4-b8c6-bbc2e122
 
 `/warn add (person to warn) (offence from dropdown list) (give however much extra detail you want)`
 **Required Role:** Trial Moderator or higher.
-\nThis creates a Sersi Warning Case for this user.
+
+This creates a Sersi Warning Case for this user.
 
 
 ## Deactivating a Warning
